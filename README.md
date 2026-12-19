@@ -4,31 +4,27 @@
 
 # RoachNet Maps
 
-The offline map packs RoachNet's Maps pane draws: vector tiles in the PMTiles format, drawn on your Mac with no tile server and no web view. Once a pack is on your Mac, the map works without a connection.
+These are the offline map packs for RoachNet's Maps pane. Each pack is a PMTiles file of vector tiles that RoachNet draws on your Mac, with no tile server and no web view. Once a pack is downloaded, that part of the map works without a connection.
 
 **Maps 2026-10** · 57 packs, about 18 GB in all · [Maps guide](https://roachnet.org/docs/guides/maps/)
 
-## What's here
+## What's in the release
 
-The [2026-10 release](https://github.com/RoachWares/RoachNet-Maps/releases/tag/maps-2026-10) holds the packs:
-
-- the 50 states and the District of Columbia;
-- five territories: American Samoa, Guam, the Northern Mariana Islands, Puerto Rico and the U.S. Virgin Islands;
-- a world overview (`global-min`).
+The packs are attached to the [2026-10 release](https://github.com/RoachWares/RoachNet-Maps/releases/tag/maps-2026-10). There's one for each of the 50 states and the District of Columbia, one for each of five territories (American Samoa, Guam, the Northern Mariana Islands, Puerto Rico and the U.S. Virgin Islands), and a low-detail map of the whole world (`global-min`).
 
 `packs-inventory-2026-10.json` lists every pack with its size in bytes and its SHA-256, so you can check a download.
 
-## Get a pack
+## Getting packs
 
-You don't need to download packs by hand. In RoachNet, install the ones you want from [RoachNet Apps](https://roachnet.org/docs/guides/apps-and-packs/); **Install base maps** also queues the World Atlas. Downloads resume after a stall instead of starting over, and the packs are kept in `~/RoachNet/storage/maps/pmtiles`.
+You don't need to download packs yourself. In RoachNet, install the ones you want from [RoachNet Apps](https://roachnet.org/docs/guides/apps-and-packs/), or choose **Install base maps**, which also queues the world map. If a download stalls, it picks up where it left off instead of starting over. Packs are stored in `~/RoachNet/storage/maps/pmtiles`.
 
-To check a pack you downloaded yourself:
+If you downloaded a pack by hand, you can check it like this:
 
 ```sh
 shasum -a 256 delaware_2026-10.pmtiles
 ```
 
-and compare the result with the pack's `sha256` in the inventory.
+The result should match that pack's `sha256` in the inventory.
 
 ## Credit
 
@@ -36,9 +32,8 @@ Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright
 
 ## Help
 
-- **Documentation:** [roachnet.org/docs](https://roachnet.org/docs/)
-- **Something wrong with a pack?** Email [support@roachwares.org](mailto:support@roachwares.org).
+The docs are at [roachnet.org/docs](https://roachnet.org/docs/). If something's wrong with a pack, email [support@roachwares.org](mailto:support@roachwares.org).
 
 ---
 
-<sub>Made by RoachWares LLC. RoachNet · offline on purpose.</sub>
+<sub>RoachNet is made by RoachWares LLC.</sub>
